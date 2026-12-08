@@ -72,7 +72,7 @@ First-principles (DFT) calculations are accurate but expensive, especially when 
 
 ## Author
 
-[Your name], MSc Physics. Interests: computational materials science, defect and dopant engineering, data-driven materials discovery.
+[Jannat Ara Jui, MSc Physics. Interests: computational materials science, defect and dopant engineering, data-driven materials discovery.
 
 ## License
 
